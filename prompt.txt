@@ -1,0 +1,2 @@
+Eight Arms, One Ramen Pot: build a program that writes one square illustration to /output/entry.png (1024x1024, at most 1 MiB): a focused octopus in a chef headband running a busy ramen kitchen, cooking and serving steaming ramen bowls across a bustling counter, family-friendly in tone. Judged pairwise as a character concept artist on: octopus ramen kitchen as clear subject, dynamic storytelling, character and humour, warm kitchen lighting, clarity and finish.
+v2 fix: new scene mechanism/composition, not a reword or recolor of v1.
